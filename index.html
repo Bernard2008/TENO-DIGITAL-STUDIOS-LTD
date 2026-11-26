@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>TENO DIGITAL STUDIOS | The Eagle Without Rival</title>
+    <link rel="icon" href="imagefolder/eagle-lens.png" type="image/png">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <header>
@@ -49,7 +52,7 @@
             </a>
 
         </div>
-
+        <div class="cover-photo"><img src="imagefolder/Trad.jpg.jpg" alt="cover photo" id="cover-photo"></div>
     </section>
 
 
@@ -165,17 +168,13 @@
 
         <div class="portfolio-grid">
 
-            <img src="imagefolder/wedding.jpg.jpg"
-                 alt="Luxury wedding photography">
+            <img src="imagefolder/wedding.jpg.jpg" alt="Luxury wedding photography">
 
-            <img src="imagefolder/portrait.jpg.JPG"
-                 alt="Professional portrait photography">
+            <img src="imagefolder/portrait.jpg.JPG" alt="Professional portrait photography">
 
-            <img src="imagefolder/trad_2.jpg.jpg"
-                 alt="Professional event photography">
+            <img src="imagefolder/trad_2.jpg.jpg" alt="Professional event photography">
 
-            <img src="imagefolder/aerial.jpg.webp"
-                 alt="Aerial drone photography">
+            <img src="imagefolder/aerial.jpg.webp" alt="Aerial drone photography">
 
         </div>
 
@@ -197,9 +196,7 @@
 
         </div>
 
-        <a href="https://wa.me/2348033481465"
-           class="book-btn"
-           target="_blank">
+        <a href="https://wa.me/2348033481465" class="book-btn" target="_blank">
 
             Make An Enquiry
 
@@ -214,32 +211,45 @@
 
         <h2>Contact TENO DIGITAL STUDIOS</h2>
 
-        <p>Location: Odume, Obosi, Anambra State, Nigeria</p>
+        <div class="info">
+            <p>
+            <div>
+                <div><img src="imagefolder/location.jpg" alt="location icon"></div>: Odume, Obosi, Anambra State,
+                Nigeria</p>
+            </div>
 
-        <p>
-            Phone:
-            <a href="tel:08033481465">08033481465</a>
-        </p>
+            <div>
+                <p>
+                <div><img src="imagefolder/phone.jpg" alt="phone icon"></div>:
+                <a href="tel:08033481465">08033481465</a>
+                </p>
+            </div>
 
-        <p>
-            Phone:
-            <a href="tel:08149366845">08149366845</a>
-        </p>
+            <div>
+                <p>
+                <div><img src="imagefolder/phone.jpg" alt="phone icon"></div>:
+                <a href="tel:08149366845">08149366845</a>
+                </p>
+            </div>
 
-        <p>
-            Email:
-            <a href="mailto:tenodigitalstudiosltd@gmail.com">
-                tenodigitalstudiosltd@gmail.com
-            </a>
-        </p>
+            <div>
+                <p>
+                <div><img src="imagefolder/email.jpg" alt="email icon"></div>:
+                <a href="mailto:tenodigitalstudiosltd@gmail.com">
+                    tenodigitalstudiosltd@gmail.com
+                </a>
+                </p>
+            </div>
 
-        <p>
-            Instagram:
-            <a href="https://instagram.com/teno_weddings"
-               target="_blank">
-                @teno_weddings
-            </a>
-        </p>
+            <div>
+                <p>
+                <div> <img src="imagefolder/instagram.jpg" alt="instagram icon"></div>:
+                <a href="https://instagram.com/teno_weddings" target="_blank">
+                    @teno_weddings
+                </a>
+                </p>
+            </div>
+        </div>
 
     </section>
 
@@ -260,18 +270,20 @@
     </footer>
 
 
-    <a class="whatsapp-float" href="https://wa.me/2348033481465" target="_blank" rel="noopener" aria-label="Chat with TENO on WhatsApp">WA</a>
+    <a class="whatsapp-float" href="https://wa.me/2348033481465" target="_blank" rel="noopener"
+        aria-label="Chat with TENO on WhatsApp">WA</a>
     <script>
-    
+
         const images = document.querySelectorAll(".portfolio-grid img");
         if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
             const observer = new IntersectionObserver(entries => entries.forEach(entry => {
                 if (entry.isIntersecting) { entry.target.classList.add("image-seen"); observer.unobserve(entry.target); }
-            }), {threshold: 0.15});
+            }), { threshold: 0.15 });
             images.forEach(image => observer.observe(image));
         }
         const yearText = document.querySelector("footer p");
         if (yearText) yearText.innerHTML = "&copy; " + new Date().getFullYear() + " TENO DIGITAL STUDIOS. All Rights Reserved.";
     </script>
 </body>
+
 </html>

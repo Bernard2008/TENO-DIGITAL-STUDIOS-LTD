@@ -1,0 +1,484 @@
+/* TENO DIGITAL STUDIOS — premium green design */
+:root {
+    --dark-green: #102c20;
+    --main-green: #26764b;
+    --light-green: #e8eee7;
+    --cream: #f7f6f0;
+    --ink: #18231c;
+    --muted: #68736b;
+    --serif: Georgia, "Times New Roman", serif
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+}
+
+html {
+    scroll-behavior: smooth
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fffefa;
+    color: var(--ink);
+    line-height: 1.7
+}
+
+a {
+    color: inherit
+}
+
+img {
+    max-width: 100%;
+    display: block
+}
+
+header {
+    min-height: 92px;
+    padding: 8px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    background: #fffefaed;
+    backdrop-filter: blur(14px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #102c2017
+}
+
+.logo img {
+    width: 145px;
+    height: 76px;
+    object-fit: contain
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: clamp(14px, 2.2vw, 30px)
+}
+
+nav a {
+    color: #344239;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .04em;
+    transition: .2s
+}
+
+nav a:hover {
+    color: var(--main-green)
+}
+
+.book-btn {
+    display: inline-block;
+    background: var(--dark-green);
+    color: #fff;
+    padding: 13px 20px;
+    border-radius: 0;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    transition: .25s
+}
+
+.book-btn:hover {
+    background: var(--main-green);
+    transform: translateY(-2px)
+}
+
+.hero {
+    min-height: min(740px, calc(100vh - 92px));
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 90px 10%;
+    color: white;
+    background: linear-gradient(90deg, #061b11dc, #061b1180 55%, #061b1120), url("imagefolder/hero.jpg") center/cover no-repeat
+}
+
+.hero-content {
+    max-width: 720px
+}
+
+.tagline {
+    color: #c2e4c9;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: .24em
+}
+
+.hero h1 {
+    font-size: clamp(44px, 7vw, 84px);
+    line-height: 1.04;
+    letter-spacing: -.055em;
+    margin: 24px 0
+}
+
+.hero p:not(.tagline) {
+    max-width: 510px;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #ffffffd9
+}
+
+.hero .book-btn {
+    margin-top: 30px;
+    background: white;
+    color: var(--dark-green);
+    padding: 16px 24px
+}
+
+.hero .book-btn:hover {
+    background: #d9eedf
+}
+
+section {
+    padding: 100px 9%
+}
+
+.section-title {
+    text-align: left;
+    margin: 0 0 44px
+}
+
+.section-title h2,
+.about h2,
+.contact h2 {
+    font-size: clamp(35px, 5vw, 58px);
+    line-height: 1.12;
+    letter-spacing: -.045em;
+    color: var(--dark-green)
+}
+
+.section-title p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 12px
+}
+
+.about {
+    background: var(--cream);
+    text-align: left
+}
+
+.about-content {
+    max-width: 850px;
+    margin: auto
+}
+
+.about p {
+    color: #5d685f;
+    font-size: 15px;
+    line-height: 2;
+    margin-top: 20px
+}
+
+.about strong {
+    display: inline-block;
+    color: var(--main-green);
+    font-size: 11px;
+    letter-spacing: .18em;
+    margin-top: 20px
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0;
+    border-top: 1px solid #102c2020;
+    border-left: 1px solid #102c2020
+}
+
+.service-card {
+    padding: 32px 27px;
+    min-height: 250px;
+    border-right: 1px solid #102c2020;
+    border-bottom: 1px solid #102c2020;
+    border-radius: 0;
+    background: white;
+    transition: background .25s, transform .25s
+}
+
+.service-card:hover {
+    background: #f0f6ef;
+    transform: translateY(-4px);
+    box-shadow: none
+}
+
+.service-card h3 {
+    font: 24px/1.2 var(--serif);
+    color: var(--dark-green);
+    margin: 15px 0
+}
+
+.service-card p {
+    font-size: 12px;
+    line-height: 1.9;
+    color: var(--muted)
+}
+
+.portfolio {
+    background: var(--dark-green)
+}
+
+.portfolio .section-title h2 {
+    color: white
+}
+
+.portfolio .section-title p {
+    color: #ffffffa8
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: 1.15fr .85fr 1fr;
+    grid-auto-rows: 245px;
+    gap: 14px
+}
+
+.portfolio-grid img {
+    width: 100%;
+    height: 100%;
+    min-height: 230px;
+    object-fit: cover;
+}
+
+.portfolio-grid img:nth-child(2),
+.portfolio-grid img:nth-child(3) {
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    object-position: center;
+}
+
+.portfolio-grid img:hover {
+    transform: scale(1.025)
+}
+
+.portfolio-grid img:first-child {
+    grid-row: span 2
+}
+
+.portfolio-grid img:last-child {
+    grid-column: span 2
+}
+
+.booking {
+    text-align: center;
+    background: var(--cream)
+}
+
+.booking .section-title {
+    text-align: center
+}
+
+.booking p {
+    margin: 15px auto 25px;
+    max-width: 540px;
+    color: var(--muted);
+    font-size: 14px
+}
+
+.booking .book-btn {
+    padding: 16px 25px
+}
+
+.contact {
+    background: var(--light-green);
+    color: var(--dark-green);
+    text-align: left
+}
+
+.contact h2 {
+    margin-bottom: 30px
+}
+
+.contact p {
+    margin: 13px 0;
+    font-size: 14px
+}
+
+.contact a {
+    color: var(--main-green);
+    text-decoration: none
+}
+
+.contact a:hover {
+    text-decoration: underline
+}
+
+footer {
+    background: #091b14;
+    color: #fff;
+    text-align: left;
+    padding: 30px 7%;
+    font-size: 11px;
+    letter-spacing: .08em
+}
+
+footer p+p {
+    color: #b9d9c0;
+    margin-top: 5px
+}
+
+@media(max-width:900px) {
+    header {
+        padding-inline: 5%
+    }
+
+    nav {
+        gap: 13px
+    }
+
+    nav a {
+        font-size: 11px
+    }
+
+    section {
+        padding: 78px 6%
+    }
+
+    .services-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
+    .portfolio-grid {
+        grid-auto-rows: 210px
+    }
+}
+
+@media(max-width:680px) {
+    header {
+        min-height: 80px;
+        flex-direction: column;
+        gap: 9px;
+        padding: 8px 4%
+    }
+
+    .logo img {
+        width: 115px;
+        height: 58px
+    }
+
+    nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 9px 16px
+    }
+
+    nav a {
+        font-size: 10px
+    }
+
+    nav .book-btn {
+        padding: 9px 12px
+    }
+
+    .hero {
+        min-height: 570px;
+        padding: 75px 7%;
+        background-position: 58% center
+    }
+
+    .hero h1 {
+        font-size: clamp(42px, 11vw, 62px)
+    }
+
+    .hero p:not(.tagline) {
+        font-size: 14px
+    }
+
+    section {
+        padding: 68px 7%
+    }
+
+    .services-container {
+        grid-template-columns: 1fr
+    }
+
+    .service-card {
+        min-height: 210px
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-auto-rows: 170px;
+        gap: 9px
+    }
+
+    .portfolio-grid img {
+        min-height: 170px
+    }
+
+    .portfolio-grid img:first-child {
+        grid-row: span 2
+    }
+
+    .portfolio-grid img:last-child {
+        grid-column: span 2
+    }
+
+    .section-title h2,
+    .about h2,
+    .contact h2 {
+        font-size: 36px
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    html {
+        scroll-behavior: auto
+    }
+
+    *,
+    *:before,
+    *:after {
+        transition: none !important
+    }
+}
+
+/* Floating WhatsApp contact shortcut */
+.whatsapp-float {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 900;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #168b50;
+    color: #fff;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 800;
+    box-shadow: 0 8px 24px #0003;
+    transition: transform .2s
+}
+
+.whatsapp-float:hover {
+    transform: translateY(-4px)
+}
+
+.portfolio-hint {
+    color: #ffffff99;
+    font-size: 10px;
+    margin-top: 17px
+}
+
+@media(prefers-reduced-motion:no-preference) {
+    .portfolio-grid img {
+        opacity: .9
+    }
+
+    .portfolio-grid img.image-seen {
+        opacity: 1
+    }
+}

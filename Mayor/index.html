@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TENO DIGITAL STUDIOS | The Eagle Without Rival</title>
+    <link rel="stylesheet" href="style.Css">
+</head>
+<body>
+
+    <header>
+        <a href="#home" class="logo">
+            <img src="imagefolder/eagle-lens.png.png" alt="TENO Digital Studios">
+        </a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+            <a href="#booking" class="book-btn">Book Now</a>
+        </nav>
+
+    </header>
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="tagline">
+                THE EAGLE WITHOUT RIVAL
+            </p>
+
+            <h1>
+                Capturing Moments.
+                Creating Legacies.
+            </h1>
+
+            <p>
+                Professional Photography, Cinematography
+                and Visual Storytelling.
+                We transform beautiful moments into timeless memories.
+            </p>
+
+            <a href="#booking" class="book-btn">
+                Book A Session
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <section class="about" id="about">
+
+        <div class="about-content">
+
+            <h2>Welcome to TENO DIGITAL STUDIOS</h2>
+
+            <p>
+                TENO DIGITAL STUDIOS is a professional
+                photography and visual production brand
+                dedicated to capturing extraordinary moments
+                and creating compelling visual experiences.
+
+                From luxury weddings to professional portraits,
+                documentary productions and aerial photography,
+                we bring every story to life through creativity
+                and excellence.
+            </p>
+
+            <br>
+
+            <strong>
+                The Eagle Without Rival.
+            </strong>
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICES SECTION -->
+
+    <section id="services">
+
+        <div class="section-title">
+
+            <h2>Our Services</h2>
+
+            <p>
+                Exceptional visual experiences.
+                Professional creative services.
+            </p>
+
+        </div>
+
+        <div class="services-container">
+
+            <div class="service-card">
+                <h3>Documentary Shoots</h3>
+                <p>
+                    Powerful visual storytelling through
+                    professional documentary photography
+                    and filmmaking.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3>Portrait Studio Photography</h3>
+                <p>
+                    Beautiful professional portraits,
+                    personal branding and creative
+                    studio photography.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3>Luxury Wedding Coverages</h3>
+                <p>
+                    Premium wedding photography and
+                    cinematic video coverage preserving
+                    your special memories.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3>Event Commercial Shoots</h3>
+                <p>
+                    Professional event coverage,
+                    corporate photography and
+                    commercial visual production.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3>Professional Aerial Photography</h3>
+                <p>
+                    Stunning aerial photography and
+                    cinematic drone videography from
+                    unique perspectives.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PORTFOLIO SECTION -->
+
+    <section class="portfolio" id="portfolio">
+
+        <div class="section-title">
+
+            <h2>Our Creative Portfolio</h2>
+
+            <p>
+                A glimpse into our world of creativity.
+            </p>
+
+        </div>
+
+        <div class="portfolio-grid">
+
+            <img src="imagefolder/wedding.jpg.jpg"
+                 alt="Luxury wedding photography">
+
+            <img src="imagefolder/portrait.jpg.JPG"
+                 alt="Professional portrait photography">
+
+            <img src="imagefolder/trad_2.jpg.jpg"
+                 alt="Professional event photography">
+
+            <img src="imagefolder/aerial.jpg.webp"
+                 alt="Aerial drone photography">
+
+        </div>
+
+    </section>
+
+
+    <!-- BOOKING SECTION -->
+
+    <section class="booking" id="booking">
+
+        <div class="section-title">
+
+            <h2>Let's Work Together</h2>
+
+            <p>
+                Have an upcoming event or photography project?
+                We would love to hear from you.
+            </p>
+
+        </div>
+
+        <a href="https://wa.me/2348033481465"
+           class="book-btn"
+           target="_blank">
+
+            Make An Enquiry
+
+        </a>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact" id="contact">
+
+        <h2>Contact TENO DIGITAL STUDIOS</h2>
+
+        <p>Location: Odume, Obosi, Anambra State, Nigeria</p>
+
+        <p>
+            Phone:
+            <a href="tel:08033481465">08033481465</a>
+        </p>
+
+        <p>
+            Phone:
+            <a href="tel:08149366845">08149366845</a>
+        </p>
+
+        <p>
+            Email:
+            <a href="mailto:tenodigitalstudiosltd@gmail.com">
+                tenodigitalstudiosltd@gmail.com
+            </a>
+        </p>
+
+        <p>
+            Instagram:
+            <a href="https://instagram.com/teno_weddings"
+               target="_blank">
+                @teno_weddings
+            </a>
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 TENO DIGITAL STUDIOS.
+            All Rights Reserved.
+        </p>
+
+        <p>
+            THE EAGLE WITHOUT RIVAL.
+        </p>
+
+    </footer>
+
+
+    <a class="whatsapp-float" href="https://wa.me/2348033481465" target="_blank" rel="noopener" aria-label="Chat with TENO on WhatsApp">WA</a>
+    <script>
+    
+        const images = document.querySelectorAll(".portfolio-grid img");
+        if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+                if (entry.isIntersecting) { entry.target.classList.add("image-seen"); observer.unobserve(entry.target); }
+            }), {threshold: 0.15});
+            images.forEach(image => observer.observe(image));
+        }
+        const yearText = document.querySelector("footer p");
+        if (yearText) yearText.innerHTML = "&copy; " + new Date().getFullYear() + " TENO DIGITAL STUDIOS. All Rights Reserved.";
+    </script>
+</body>
+</html>
